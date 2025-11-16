@@ -1,0 +1,113 @@
+body {
+  font-family: "Happy Monkey", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  background: linear-gradient(#9999a7, #000000);
+  color: white;
+}
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 3px black;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+#engi {
+  width: 200px;
+  height: auto;
+  border: 12px solid rgb(139, 133, 133);
+  border-radius: 20%;
+  margin: 20px 0;
+  box-shadow: 0 0 10px black;
+}
+.info {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+    
+}
+.left, .right{
+  text-align: center;
+  width: 45%;
+  color:rgb(71, 117, 154);
+}
+#hossam-name, #belal-name{
+    margin: 0;
+    padding: 5px 10px;
+    border-radius: 5px;
+} 
+
+.text1 {
+  color: rgb(59, 77, 148);
+  text-align: center;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 220px;
+    height: 300px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+#popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0,0,0,0.85);
+    color: white;
+    padding: 20px 30px;
+    border-radius: 15px;
+    display: none;
+    font-size: 20px;
+    animation: fadeIn 0.4s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translate(-50%, -48%); }
+    to   { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+.footer{
+  padding :30px 0px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  width: 100%;
+}
+.footer-section{
+  width: 33%;
+}
+.footer-section h3 h2{
+  margin-bottom:10px;
+  font-size: 20px;
+  color:#8ecaff
+}
+.footer-section a {
+color: #ddd;
+text-decoration: none;
+font-size: 16px;
+transition: 0.3s;
+}
+.footer a:hover {
+color: #8ecaff;
+}

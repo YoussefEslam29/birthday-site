@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belal and Hossam's Birthday</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+    <header>
+        <h1>🎉Welcome to these little 2 <span>ENGINEERS</span> birthdayyy!🎉</h1>
+        <img id = "engi" src = "pics/IMG-20251114-WA0081.jpg" >
+        <div class = "info"> 
+            <div class = "left">
+                <h2 id ="hossam-name">Hossam : 20 yo </h2>
+                <p id ="hossam-birthday">11/15/2005</p>
+            </div>
+            <div class ="right">
+                <h2 id ="belal-name">Belal : 20 yo </h2>
+                <p id ="belal-birthday">11/16/2005</p>
+            </div>
+         </div>
+    </header>
+
+    <main>
+        <div class="text1">
+            <h2>🎂 Happy Birthday Belal and Hossam! 🎉</h2>
+            <h2>📸 Here are some great moments we spend together 🖼️</h2>
+            <p> (click on the pics)</p>
+        </div>
+        
+
+     <div class="gallery">
+        <img src="B PIC/20250408_223747.jpg" onclick ="showMessage('this is a random pic of me and belal we always take some silly ass pics during lectures😂')" alt="Belal and Hossam 1">
+        <img src="B PIC/IMG_20241116_004756_178.jpg" onclick ="showMessage('😎this is a cool pic of me and belal at our friends gradution karim also a nice funny guy😎')" alt="Belal and Hossam 2">
+        <img src="pics/IMG-20251114-WA0038.jpg" onclick ="showMessage('this is me and hossam one of the purest souls in this hell i really wish the best for him always.')" alt="Belal and Hossam 3">
+        <img src="pics/IMG-20251114-WA0086.jpg" onclick ="showMessage('here is a pic of the gang where we took it in labash')" alt="Belal and Hossam 4">
+        <img src="pics/IMG-20241113-WA0039(1).jpg" onclick ="showMessage('SLEEPY HOSSAM 😴😴🛌')" alt="Belal and Hossam 5">
+        <img src="pics/IMG-20250627-WA0228.jpg" onclick ="showMessage('here is a pic at sanhouries sa7el where we had soooo much fun. And fun fact it was the same day we finished our final exams.')" alt="Belal and Hossam 6">
+    </div>
+       
+
+        <div id="popup">
+            <p id="popupText">im happy to share these bueatiful memories with you guys. </p>
+        </div>
+
+    </main>
+
+
+
+    <footer class = "footer">
+        <div class = "footer-section">
+            <h3> HOSSAM :</h3>
+            <a href = "https://www.instagram.com/mohamed_hossam151105?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target ="_blank">Instagram</a>
+            
+            <a href = "" target ="_blank">Linkedin</a>
+        </div>
+        <div class = "footer-section">
+             <h2> YOUSSEF ISLAM </h2>
+             <p>(the creator of this website)</p>
+            <a href = "https://www.instagram.com/xixya_29/" target ="_blank">Instagram</a>
+            
+            <a href = "https://www.linkedin.com/in/youssef-eslam-hussein-240142205?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target ="_blank">Linkedin</a>
+        </div>
+        <div class = "footer-section">
+             <h3> BELAL :</h3>
+            <a href = "https://www.instagram.com/belal.moussa.52?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target ="_blank">Instagram</a>
+            
+            <a href = "https://www.linkedin.com/in/belal-moussa-a45825239/" target ="_blank">Linkedin</a>
+        </div>
+    </footer>
+</body>
+</html>
+
+<script>
+function showMessage(text) {
+    let popup = document.getElementById("popup");
+    let popupText = document.getElementById("popupText");
+
+    popupText.textContent = text;
+    popup.style.display = "block";
+
+    // Hide popup after 20 seconds
+    setTimeout(() => {
+        popup.style.display = "none";
+    }, 20000);
+}
+</script>
